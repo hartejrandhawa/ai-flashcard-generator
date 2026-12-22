@@ -8,6 +8,10 @@ Turn study notes into flashcards and review them on a spaced-repetition schedule
 4. [SM-2](https://en.wikipedia.org/wiki/SuperMemo#Algorithm_SM-2) (the algorithm behind Anki) schedules the next review: cards you know come back less often, cards you struggle with come back sooner.
 5. Export any deck as CSV (importable into Anki).
 
+![Decks page showing how many cards are due in each deck](docs/decks.png)
+
+![Studying a card, with Again, Hard, Good and Easy ratings](docs/study.png)
+
 ## Architecture
 
 ```
